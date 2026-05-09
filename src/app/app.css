@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 50vw;
+  height: 100vh;
+  background: white;
+  border-radius: 24px 0 0 24px;
+  padding: 48px 40px;
+  box-shadow: -8px 0 40px rgba(0,0,0,0.15);
+  overflow-y: auto;
+}
+
+h1 {
+  font-size: 28px;
+  color: #1a56db;
+  margin-bottom: 16px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+  background: #eff6ff;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 15px;
+  border: 2px solid #dbeafe;
+  border-radius: 10px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.input-row input:focus {
+  border-color: #1a56db;
+}
+
+.btn-add {
+  padding: 12px 20px;
+  background: #1a56db;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-add:hover {
+  background: #1e40af;
+}
+
+ul {
+  list-style: none;
+}
+
+.container li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  background: #f8faff;
+  border-radius: 10px;
+  border: 1px solid #dbeafe;
+  transition: background 0.2s;
+  color: #1f2937;
+}
+
+.container li:hover {
+  background: #eff6ff;
+}
+
+.container li input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #1a56db;
+  cursor: pointer;
+}
+
+.container li span {
+  flex: 1;
+  font-size: 15px;
+  color: #1f2937;
+}
+
+.container li span.done {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.btn-remove {
+  background: none;
+  border: none;
+  color: #ef4444;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.btn-remove:hover {
+  background: #fee2e2;
+}
+
+.empty {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 15px;
+  padding: 32px 0;
+}
+
+.btn-clear {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  background: none;
+  border: 2px solid #ef4444;
+  color: #ef4444;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-clear:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.logo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.logo-row h1 {
+  margin-bottom: 0;
+}

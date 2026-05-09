@@ -1,0 +1,71 @@
+<div class="sidebar-logo">
+  <svg width="56" height="56" viewBox="0 0 36 36" fill="none">
+    <rect width="36" height="36" rx="10" fill="white" fill-opacity="0.25"/>
+    <path d="M10 13h10M10 18h8M10 23h12" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M24 20l2.5 2.5L30 18" stroke="#60efb0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <span>TASKFLOW</span>
+</div>
+
+<div class="sidebar-info">
+  <div class="how-to">
+    <h2>How to use</h2>
+    <ul>
+      <li>✅ Type a task and press <strong>Add</strong></li>
+      <li>☑️ Check the box to mark as done</li>
+      <li>✕ Press the red button to delete</li>
+      <li>🗑️ Press <strong>Clear All</strong> to remove all tasks</li>
+    </ul>
+  </div>
+
+  <div class="authors">
+    <h2>Developers</h2>
+    <ul>
+      <li>👨‍💻 Omadbek Qosimov</li>
+      <li>👨‍💻 Asadjon Isroilov</li>
+      <li>👨‍💻 Nodirbek Yunusov</li>
+      <li>👨‍💻 Dilshodbek Tolibov</li>
+    </ul>
+  </div>
+</div>
+
+<div class="container">
+  <div class="logo-row">
+    <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+      <rect width="36" height="36" rx="10" fill="#1a56db"/>
+      <path d="M10 13h10M10 18h8M10 23h12" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M24 20l2.5 2.5L30 18" stroke="#60efb0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <h1>TaskFlow</h1>
+  </div>
+
+  <div class="stats">
+    <span>Total: {{ todos.length }}</span>
+    <span>Done: {{ completed }} / {{ todos.length }}</span>
+  </div>
+
+  <div class="input-row">
+    <input
+      [(ngModel)]="newTodo"
+      placeholder="Enter a task..."
+      (keyup.enter)="add()"
+    />
+    <button class="btn-add" (click)="add()">Add</button>
+  </div>
+
+  <ul>
+    <li *ngFor="let todo of todos; let i = index">
+      <input type="checkbox" [(ngModel)]="todo.done" />
+      <span [class.done]="todo.done">{{ todo.text }}</span>
+      <button class="btn-remove" (click)="remove(i)">✕</button>
+    </li>
+  </ul>
+
+  <div class="empty" *ngIf="todos.length === 0">
+    No tasks yet. Add one above!
+  </div>
+
+  <button class="btn-clear" *ngIf="todos.length > 0" (click)="clearAll()">
+    Clear All
+  </button>
+</div>
